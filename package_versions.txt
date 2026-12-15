@@ -6,7 +6,7 @@ alpine-baselayout-data              3.7.2-r1                apk
 alpine-keys                         2.6-r0                  apk             
 alpine-release                      3.24.4-r0               apk             
 aom-libs                            3.14.1-r0               apk             
-apache2-utils                       2.4.71-r0               apk             
+apache2-utils                       2.4.72-r0               apk             
 apk-tools                           3.0.11-r0               apk             
 apr                                 1.7.6-r0                apk             
 apr-util                            1.6.4-r0                apk             
@@ -24,14 +24,14 @@ ca-certificates                     20261020-r0             apk
 ca-certificates-bundle              20261020-r0             apk             
 carbonphp/carbon-doctrine-types     3.2.1                   php-composer    
 catatonit                           0.2.1-r0                apk             
-composer                            2.11.3                  binary          
+composer                            2.11.4                  binary          
 coreutils                           9.11-r0                 apk             
 coreutils-env                       9.11-r0                 apk             
 coreutils-fmt                       9.11-r0                 apk             
 coreutils-sha512sum                 9.11-r0                 apk             
 curl                                8.23.0-r0               apk             
 dasprid/enum                        1.0.7                   php-composer    
-dbus-libs                           1.16.2-r2               apk             
+dbus-libs                           1.16.6-r0               apk             
 dflydev/dot-access-data             v3.0.3                  php-composer    
 doctrine/inflector                  2.1.1                   php-composer    
 doctrine/lexer                      3.0.3                   php-composer    
@@ -92,7 +92,7 @@ libeconf                            0.8.3-r0                apk
 libedit                             20260508.3.1-r1         apk             
 libevent                            2.1.13-r0               apk             
 libexpat                            2.11.0-r0               apk             
-libffi                              3.8.2-r0                apk             
+libffi                              3.8.3-r0                apk             
 libfontenc                          1.1.10-r0               apk             
 libgcc                              15.2.0-r5               apk             
 libice                              1.1.2-r0                apk             
@@ -145,7 +145,7 @@ netcat-openbsd                      1.234.1-r0              apk
 nette/schema                        v1.4.0                  php-composer    
 nette/utils                         v4.1.6                  php-composer    
 nghttp2-libs                        1.70.0-r0               apk             
-nginx                               1.30.8-r2               apk             
+nginx                               1.30.9-r0               apk             
 nikic/php-parser                    v5.10.0                 php-composer    
 nunomaduro/termwind                 v2.4.1                  php-composer    
 onelogin/php-saml                   4.6.0                   php-composer    
